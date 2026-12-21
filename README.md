@@ -3,6 +3,8 @@
 Begehbarer 3D-Edubreakout zur Weimarer Republik für den Geschichtsunterricht der Qualifikationsphase (Q2, NRW, Inhaltsfeld 5). Die Schülerinnen und Schüler bewegen sich durch drei Räume (Weimar 1918–1923, Potsdamer Platz 1924–1929, Plenarsaal 1929–1933), lösen zwölf Stationen und stehen am Ende vor der Tür zum 30. Januar 1933. Ziel ist, die Ursachen für den Aufstieg der NSDAP erklären zu können.
 
 
+[Impressum und Datenschutz](https://loew-gsa.github.io/akte-republik-spiel/impressum.html)
+
 **Spielen:** `index.html` herunterladen und im Browser öffnen (offline, auch auf dem iPad) – oder über GitHub Pages direkt im Browser.
 
 Die Stationen verweisen auf das Lehrwerk *Zeiten und Menschen, Geschichte Qualifikationsphase NRW* (Schöningh/Westermann), das zum Spielen gebraucht wird. Das Spiel enthält keine Scans oder Abbildungen aus dem Buch. Lösungsblatt und Lehrkraftcode sind nicht Teil dieses Repositorys; Lehrkräfte können sie bei Arne Loewenich erfragen.
